@@ -1,4 +1,6 @@
 version: 2
+# Re-validated 2026-12-15: the minimatch override is 11.0.13 in package.json, so
+# the security update resolves. This touch makes Dependabot re-evaluate the stale job.
 updates:
   - package-ecosystem: npm
     directory: /

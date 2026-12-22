@@ -10,6 +10,12 @@ updates:
       npm:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+    ignore:
+      # TypeScript 7 is uninstallable here: ts-jest 29.4.15 peers typescript ">=4.3 <7"
+      # and typescript-eslint 8.77.0 peers ">=4.8.4 <6.1.0" (npm ERESOLVE). Keep TS 6
+      # until those tools accept TS 7 (see #33, closed).
+      - dependency-name: typescript
+        versions: [">=7"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly, day: monday }

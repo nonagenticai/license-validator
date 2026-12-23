@@ -29,20 +29,21 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.5.0",
-    "jest": "^30.4.2",
-    "n8n-workflow": "^3.3.0",
-    "ts-jest": "^29.4.11",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "jest": "^30.5.2",
+    "n8n-workflow": "^3.7.2",
+    "ts-jest": "^29.4.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.61.1"
+    "typescript-eslint": "^8.77.0"
   },
   "author": {
     "name": "NonAgenticAI",
     "url": "https://nonagentic.ai"
   },
   "overrides": {
-    "isolated-vm": "7.0.2",
-    "minimatch": "11.0.13"
+    "glob": "15.0.10",
+    "isolated-vm": "7.0.3",
+    "minimatch": "11.0.22"
   }
 }
